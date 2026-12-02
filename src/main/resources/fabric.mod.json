@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "aurora_visuals",
+  "version": "${version}",
+  "name": "Aurora Visuals",
+  "description": "Cosmetic client-side visuals: animated HUD, target card, jump rings, hit sparks, trails and a themed menu.",
+  "authors": ["Aurora"],
+  "license": "MIT",
+  "icon": "assets/aurora_visuals/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.aurora.visuals.AuroraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
